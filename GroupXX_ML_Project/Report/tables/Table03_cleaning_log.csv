@@ -1,9 +1,0 @@
-Rule,Action,Rows_Affected,Cols_Affected,Remaining_Rows,Remaining_Cols,Rationale
-1. Create Binary Target,Defined readmit_30d = (readmitted == '<30').astype(int) and dropped readmitted,0,0,101766,50,Focus prediction specifically on 30-day acute readmissions per clinical definition.
-2. Drop Invalid Gender,Dropped rows where gender == 'Unknown/Invalid',3,0,101763,50,Invalid demographic entries with negligible sample size (3 encounters).
-3. Drop Expired/Hospice,"Dropped rows with discharge_disposition_id in [11, 13, 14, 19, 20, 21]",2423,0,99340,50,Patients deceased or discharged to hospice cannot be readmitted; retaining them biases risk estimation.
-4. Drop Transaction ID,Dropped encounter_id; retained patient_nbr strictly for group splitting,0,1,99340,49,Encounter ID is an arbitrary database index that carries no clinical generalization signal.
-5. Drop High-Missing Feature,Dropped 'weight' (96.86% missing),0,1,99340,48,Extreme missingness (>96%) makes statistical imputation unreliable and clinically misleading.
-6. Drop Zero-Variance Columns,"Dropped single unique-value columns: ['examide', 'citoglipton']",0,2,99340,46,Features with zero variance provide no discriminatory information to ML models.
-7. Map Administrative ID Columns,"Mapped admission_type_id, discharge_disposition_id, and admission_source_id to clinical clusters",0,0,99340,46,"Transforms fragmented database keys into clinically coherent, interpretable categorical groupings."
-8. Preserve Missingness as NaN,"Kept remaining clinical missing values (race, diag_1..3, etc.) as NaN",0,0,99340,46,Imputation must strictly be learned on training folds within scikit-learn pipeline (prevent leakage).
