@@ -1,0 +1,8 @@
+Metric,Count,Percentage
+Full Row Duplicates,0,0.0
+Duplicate Encounter IDs,0,0.0
+Total Encounters,101766,100.0
+Unique Patients,71518,70.28
+Patients with 1 Encounter,54745,76.55
+Patients with 2-4 Encounters,15183,21.23
+Patients with 5+ Encounters,1590,2.22

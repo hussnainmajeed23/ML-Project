@@ -1,0 +1,37 @@
+[
+  {
+    "check": "diabetic_data_exists_and_gt_10mb",
+    "status": "PASS",
+    "detail": "diabetic_data.csv size is 18.27 MB"
+  },
+  {
+    "check": "ids_mapping_exists_and_non_empty",
+    "status": "PASS",
+    "detail": "IDS_mapping.csv size is 2547 bytes"
+  },
+  {
+    "check": "diabetic_data_shape",
+    "status": "PASS",
+    "detail": "Shape is (101766, 50) (expected 101766, 50)"
+  },
+  {
+    "check": "diabetic_data_required_columns",
+    "status": "PASS",
+    "detail": "Required columns present: ['encounter_id', 'patient_nbr', 'readmitted', 'age', 'diag_1', 'insulin']"
+  },
+  {
+    "check": "ids_mapping_readable",
+    "status": "PASS",
+    "detail": "IDS_mapping has 67 rows and 2 columns"
+  },
+  {
+    "check": "dataset_information_txt",
+    "status": "PASS",
+    "detail": "Dataset_Information.txt exists and contains UCI URL"
+  },
+  {
+    "check": "links_txt",
+    "status": "PASS",
+    "detail": "Links.txt exists and contains UCI URL"
+  }
+]

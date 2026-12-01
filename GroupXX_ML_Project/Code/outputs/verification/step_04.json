@@ -1,0 +1,27 @@
+[
+  {
+    "check": "split_files_exist",
+    "status": "PASS",
+    "detail": "train.csv, test.csv, split_summary.csv exist"
+  },
+  {
+    "check": "zero_patient_overlap",
+    "status": "PASS",
+    "detail": "Patient overlap count: 0 (Train: 48953, Test: 21034)"
+  },
+  {
+    "check": "test_row_share_30_pct_pm_1_5",
+    "status": "PASS",
+    "detail": "Test share: 0.3000 (Train: 69538, Test: 29802, Total: 99340)"
+  },
+  {
+    "check": "stratification_prevalence_diff_lt_1pct",
+    "status": "PASS",
+    "detail": "Train prev: 11.39%, Test prev: 11.39%, Diff: 0.0038%"
+  },
+  {
+    "check": "target_and_patient_nbr_absent_from_X",
+    "status": "PASS",
+    "detail": "patient_nbr absent: True, target absent: True, raw target absent: True"
+  }
+]

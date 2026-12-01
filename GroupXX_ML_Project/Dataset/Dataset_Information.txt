@@ -1,0 +1,51 @@
+================================================================================
+Dataset Information: Diabetes 130-US Hospitals for Years 1999-2008
+================================================================================
+
+1. Dataset Metadata
+-------------------
+- Dataset Name: Diabetes 130-US Hospitals for Years 1999-2008
+- Source URL: https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-years-1999-2008
+- DOI: 10.24432/C5230J
+- License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+- Donation Year: 2014
+- Creators: Beata Strack, Jonathan P. DeShazo, Chris Gennings, Juan L. Olmo, Sebastian Ventura, Krzysztof J. Cios, and John N. Clore
+- Download Date: 2026-11-12
+
+2. Files & Integrity
+--------------------
+- File: diabetic_data.csv
+  Size: 19,159,383 bytes (18.27 MB)
+  SHA-256: 0689e7ec031237dc63031b938805c48377748761a3b26acab621567afa24df97
+  Dimensions: 101,766 rows, 50 columns
+
+- File: IDS_mapping.csv
+  Size: 2,547 bytes (2.49 KB)
+  SHA-256: f1bb82b471cb34649352597572c9b1fb00bd27f77b9f5a22a03dc3eb1039749e
+  Dimensions: 67 rows, 2 columns (mapping admission_type_id, discharge_disposition_id, admission_source_id)
+
+3. Problem Formulation & Target Variable
+----------------------------------------
+- Problem Type: Supervised binary classification with class imbalance
+- Target Definition: readmit_30d = 1 if raw readmitted == '<30', else 0 (raw values '>30' and 'NO' become 0)
+- Prediction Point: At discharge (only information available up to hospital discharge is utilized)
+
+4. Sensitive Attributes for Subgroup Fairness Audit
+---------------------------------------------------
+- race: AfricanAmerican, Asian, Caucasian, Hispanic, Other, missing (?)
+- gender: Female, Male, Unknown/Invalid
+- age: Discretized 10-year age brackets ([0-10) to [90-100))
+
+5. Original Paper & Dataset Citations
+--------------------------------------
+- Original Study Citation:
+  B. Strack, J. P. DeShazo, C. Gennings, J. L. Olmo, S. Ventura, K. J. Cios, and J. N. Clore,
+  "Impact of HbA1c measurement on hospital readmission rates: Analysis of 70,000 clinical database patient records,"
+  BioMed Research International, vol. 2014, Art. no. 781670, 2014.
+  DOI: https://doi.org/10.1155/2014/781670
+
+- Dataset Citation (IEEE):
+  J. Clore, K. Cios, J. DeShazo, and B. Strack, "Diabetes 130-US Hospitals for Years 1999-2008,"
+  UCI Machine Learning Repository, 2014.
+  DOI: https://doi.org/10.24432/C5230J
+  Available: https://archive.ics.uci.edu/dataset/296

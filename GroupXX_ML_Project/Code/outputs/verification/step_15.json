@@ -1,0 +1,27 @@
+[
+  {
+    "check": "q1_has_at_least_two_test_table_numbers",
+    "status": "PASS",
+    "detail": "Matched test_results.csv values: [0.1139, 0.2185, 0.5, 0.6717]"
+  },
+  {
+    "check": "q2_has_at_least_two_test_table_numbers",
+    "status": "PASS",
+    "detail": "Matched test_results.csv values: [0.1559, 0.2183, 0.2185, 0.4307, 0.7685]"
+  },
+  {
+    "check": "q3_has_at_least_two_test_table_numbers",
+    "status": "PASS",
+    "detail": "Matched test_results.csv values: [0.2183, 0.6702]"
+  },
+  {
+    "check": "at_least_8_limitations_and_6_future_items",
+    "status": "PASS",
+    "detail": "Limitations: 10, future items: 8"
+  },
+  {
+    "check": "notebook_section_15_renders_answers_and_interpretation",
+    "status": "PASS",
+    "detail": "Section 15 cells: 4"
+  }
+]

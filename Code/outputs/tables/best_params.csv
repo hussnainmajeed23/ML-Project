@@ -1,0 +1,8 @@
+model,best_pr_auc,best_params,tuning_time_sec
+xgb,0.2127,"{'colsample_bytree': 0.8, 'learning_rate': np.float64(0.013118424770919554), 'max_depth': 5, 'min_child_weight': 10, 'n_estimators': 300, 'reg_lambda': np.float64(0.1238513729886093), 'subsample': 1.0}",1537.65
+hgb,0.2121,"{'l2_regularization': np.float64(0.12563152773938666), 'learning_rate': np.float64(0.03313073862781126), 'max_iter': 400, 'max_leaf_nodes': 63, 'min_samples_leaf': 50}",405.73
+rf,0.2104,"{'n_estimators': 200, 'min_samples_leaf': 20, 'max_features': 'sqrt', 'max_depth': None}",1115.91
+mlp,0.2075,"{'alpha': np.float64(0.0006838478430964041), 'hidden_layer_sizes': (64,), 'learning_rate_init': np.float64(0.0007309539835912913)}",375.76
+lr,0.2009,{'C': np.float64(0.0019517224641449498)},197.7
+svm,0.1992,{'estimator__C': np.float64(0.0014936568554617625)},173.54
+dt,0.1942,"{'min_samples_leaf': 100, 'max_depth': 7, 'criterion': 'entropy'}",245.67

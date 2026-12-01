@@ -1,0 +1,37 @@
+[
+  {
+    "check": "all_7_best_models_cached",
+    "status": "PASS",
+    "detail": "Missing: []"
+  },
+  {
+    "check": "all_7_models_reload_and_predict",
+    "status": "PASS",
+    "detail": "Reload errors: []"
+  },
+  {
+    "check": "default_vs_tuned_cv_has_7_rows_and_cols",
+    "status": "PASS",
+    "detail": "Exists: True, Rows: 7, Cols: ['model', 'default_pr_auc', 'tuned_pr_auc', 'pr_auc_diff', 'pct_improvement']"
+  },
+  {
+    "check": "best_params_has_7_rows",
+    "status": "PASS",
+    "detail": "Exists: True, Rows: 7"
+  },
+  {
+    "check": "tuning_results_non_empty",
+    "status": "PASS",
+    "detail": "Exists: True, Rows: 87"
+  },
+  {
+    "check": "figure_09_tuning_effect_exists_and_valid",
+    "status": "PASS",
+    "detail": "Exists: True, Size: 90058 bytes"
+  },
+  {
+    "check": "tuned_pr_auc_not_degraded_beyond_0_005",
+    "status": "PASS",
+    "detail": "Degraded models: None"
+  }
+]

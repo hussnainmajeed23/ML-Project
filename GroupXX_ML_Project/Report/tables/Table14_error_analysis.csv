@@ -1,0 +1,5 @@
+cohort,count,percentage,mean_pred_prob,number_inpatient_mean,number_inpatient_std,number_inpatient_median,time_in_hospital_mean,time_in_hospital_std,time_in_hospital_median,age_mid_mean,age_mid_std,age_mid_median,num_medications_mean,num_medications_std,num_medications_median,number_diagnoses_mean,number_diagnoses_std,number_diagnoses_median,num_lab_procedures_mean,num_lab_procedures_std,num_lab_procedures_median,n_prior_visits_mean,n_prior_visits_std,n_prior_visits_median,n_med_changes_mean,n_med_changes_std,n_med_changes_median
+True Positive,2609,8.75,0.585,1.65,2.33,1.0,5.17,3.1,4.0,67.56,15.77,75.0,17.63,7.98,16.0,7.92,1.65,9.0,45.09,19.11,46.0,2.58,3.71,1.0,0.37,0.52,0.0
+False Negative,786,2.64,0.3608,0.05,0.22,0.0,3.58,2.61,3.0,64.07,15.53,65.0,13.82,6.75,13.0,6.87,2.01,7.0,39.92,19.27,41.0,0.33,0.94,0.0,0.2,0.43,0.0
+False Positive,14129,47.41,0.547,1.02,1.41,1.0,5.17,3.15,4.0,68.94,15.0,75.0,17.75,8.6,16.0,7.96,1.62,9.0,45.8,19.07,47.0,1.81,2.8,1.0,0.35,0.51,0.0
+True Negative,12278,41.2,0.3472,0.03,0.18,0.0,3.37,2.43,3.0,61.35,16.34,65.0,13.67,7.09,13.0,6.64,2.08,7.0,39.0,19.72,41.0,0.28,0.91,0.0,0.2,0.43,0.0

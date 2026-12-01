@@ -1,0 +1,27 @@
+[
+  {
+    "check": "default_cv_csv_exists",
+    "status": "PASS",
+    "detail": "File: C:\\Users\\PTCL\\Desktop\\ML Project\\Code\\outputs\\tables\\default_cv.csv"
+  },
+  {
+    "check": "default_cv_has_7_models_and_metrics",
+    "status": "PASS",
+    "detail": "Models: 7, Columns: ['model', 'fit_time_mean', 'fit_time_std', 'total_time_sec', 'pr_auc_mean', 'pr_auc_std']"
+  },
+  {
+    "check": "every_model_wrapped_in_pipeline_with_preprocessor",
+    "status": "PASS",
+    "detail": "Checked 7 pipelines"
+  },
+  {
+    "check": "scale_pos_weight_computed_from_y_train",
+    "status": "PASS",
+    "detail": "XGB scale_pos_weight: 7.7812 (expected 7.7812)"
+  },
+  {
+    "check": "all_models_mean_pr_auc_ge_baseline_minus_0_01",
+    "status": "PASS",
+    "detail": "Min model PR-AUC: 0.1191 >= threshold: 0.1039 (Baseline: 0.1139)"
+  }
+]

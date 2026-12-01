@@ -1,0 +1,37 @@
+[
+  {
+    "check": "presentation_file_exists",
+    "status": "PASS",
+    "detail": "C:\\Users\\PTCL\\Desktop\\ML Project\\Presentation\\ML_Project_Presentation.pptx"
+  },
+  {
+    "check": "exactly_15_slides",
+    "status": "PASS",
+    "detail": "Slides: 15"
+  },
+  {
+    "check": "every_slide_has_title_and_3_to_5_speaker_notes",
+    "status": "PASS",
+    "detail": "15 slide titles and speaker notes checked"
+  },
+  {
+    "check": "bullet_limits_met",
+    "status": "PASS",
+    "detail": "At most 5 bullets per slide; each bullet at most 90 characters"
+  },
+  {
+    "check": "embedded_presentation_images_exist",
+    "status": "PASS",
+    "detail": "4 embedded figure images; all contain image data"
+  },
+  {
+    "check": "demo_script_has_order_timings_and_25_viva_questions",
+    "status": "PASS",
+    "detail": "Questions: 25"
+  },
+  {
+    "check": "visual_check_or_documented_fallback",
+    "status": "PASS",
+    "detail": "LibreOffice PDF export plus rendered slide previews 1, 9, and 15; see presentation_render_review.md"
+  }
+]

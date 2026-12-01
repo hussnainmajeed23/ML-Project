@@ -1,0 +1,32 @@
+[
+  {
+    "check": "feature_list_csv_exists",
+    "status": "PASS",
+    "detail": "File: C:\\Users\\PTCL\\Desktop\\ML Project\\Code\\outputs\\tables\\feature_list.csv"
+  },
+  {
+    "check": "icd9_group_unit_tests",
+    "status": "PASS",
+    "detail": "250.83->Diabetes, 428->Circulatory, V57->Other, 786->Respiratory, NaN->Missing"
+  },
+  {
+    "check": "train_test_same_columns_no_nan_inf",
+    "status": "PASS",
+    "detail": "Columns identical: True (125 cols), Train NaN/Inf: 0/0, Test NaN/Inf: 0/0"
+  },
+  {
+    "check": "target_and_group_key_absent_from_model_inputs",
+    "status": "PASS",
+    "detail": "patient_nbr absent: True, target absent: True"
+  },
+  {
+    "check": "scaler_leakage_test_fitted_only_on_train",
+    "status": "PASS",
+    "detail": "Fitted mean: 4.366994, Train expected: 4.366994, Total (leakage) mean: 4.369348 (Diff: 0.002354)"
+  },
+  {
+    "check": "unknown_category_robustness_test",
+    "status": "PASS",
+    "detail": "Transformed row with unseen categories: shape=(1, 125)"
+  }
+]

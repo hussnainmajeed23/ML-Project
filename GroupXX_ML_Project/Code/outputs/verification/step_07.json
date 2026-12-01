@@ -1,0 +1,22 @@
+[
+  {
+    "check": "baseline_cv_csv_exists",
+    "status": "PASS",
+    "detail": "File: C:\\Users\\PTCL\\Desktop\\ML Project\\Code\\outputs\\tables\\baseline_cv.csv"
+  },
+  {
+    "check": "baseline_table_has_required_metrics_and_rows",
+    "status": "PASS",
+    "detail": "Rows: 3, Metrics: ['Accuracy', 'Precision', 'Recall', 'F1', 'ROC_AUC', 'PR_AUC']"
+  },
+  {
+    "check": "majority_baseline_accuracy_and_recall",
+    "status": "PASS",
+    "detail": "Majority Accuracy: 0.8861 (expected ~0.8861), Recall: 0.0"
+  },
+  {
+    "check": "baseline_roc_auc_and_pr_auc_values",
+    "status": "PASS",
+    "detail": "ROC-AUC: 0.5000 (expected ~0.50), PR-AUC: 0.1139 (expected ~0.1139)"
+  }
+]

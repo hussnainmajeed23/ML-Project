@@ -1,0 +1,11 @@
+Metric,Value
+Total Encounters (Rows),101766
+Total Columns,50
+Input Features Count,47
+Unique Patients,71518
+Patients with >1 Encounter,16773
+Maximum Encounters for Single Patient,40
+Full-row Duplicates,0
+Duplicate Encounter IDs,0
+Target Positive Count (<30 days),11357
+Target Positive Prevalence (%),11.16%

@@ -1,0 +1,32 @@
+[
+  {
+    "check": "python_version >= 3.10",
+    "status": "PASS",
+    "detail": "Python version is 3.12.10"
+  },
+  {
+    "check": "libraries_import",
+    "status": "PASS",
+    "detail": "All required packages import successfully"
+  },
+  {
+    "check": "sklearn_version >= 1.4",
+    "status": "PASS",
+    "detail": "scikit-learn version is 1.9.1"
+  },
+  {
+    "check": "environment_csv_saved",
+    "status": "PASS",
+    "detail": "Saved to C:\\Users\\PTCL\\Desktop\\ML Project\\Code\\outputs\\tables\\environment.csv"
+  },
+  {
+    "check": "all_folders_exist",
+    "status": "PASS",
+    "detail": "Checked 9 directories"
+  },
+  {
+    "check": "notebook_has_16_headers",
+    "status": "PASS",
+    "detail": "Found 17 markdown headers in ML_Project.ipynb"
+  }
+]

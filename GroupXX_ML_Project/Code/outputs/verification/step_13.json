@@ -1,0 +1,32 @@
+[
+  {
+    "check": "permutation_table_has_one_row_per_raw_feature",
+    "status": "PASS",
+    "detail": "Rows: 44, raw input features: 44"
+  },
+  {
+    "check": "permutation_top15_plot_exists",
+    "status": "PASS",
+    "detail": "Plot size: 85682 bytes"
+  },
+  {
+    "check": "logistic_odds_ratios_are_finite",
+    "status": "PASS",
+    "detail": "Rows: 125, all odds ratios finite: True"
+  },
+  {
+    "check": "shap_plots_or_documented_fallback",
+    "status": "PASS",
+    "detail": "SHAP plots complete: True; fallback documented: False"
+  },
+  {
+    "check": "top10_agreement_report_exists",
+    "status": "PASS",
+    "detail": "File: importance_agreement.md"
+  },
+  {
+    "check": "notebook_figures_interpreted_and_causality_stated",
+    "status": "PASS",
+    "detail": "Figures: 6, followed by interpretations: 6, causality caveat: True"
+  }
+]

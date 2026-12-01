@@ -1,0 +1,37 @@
+[
+  {
+    "check": "test_results_has_required_columns",
+    "status": "PASS",
+    "detail": "Exists: True, Required cols present: True"
+  },
+  {
+    "check": "test_results_contains_at_least_10_models",
+    "status": "PASS",
+    "detail": "Unique models (10): ['baseline_a', 'baseline_b', 'baseline_c', 'xgb', 'hgb', 'rf', 'mlp', 'lr', 'svm', 'dt']"
+  },
+  {
+    "check": "confusion_counts_sum_to_test_size",
+    "status": "PASS",
+    "detail": "Expected 29802, Min sum: 29802, Max sum: 29802"
+  },
+  {
+    "check": "majority_baseline_recall_zero",
+    "status": "PASS",
+    "detail": "Majority recall: [0.0]"
+  },
+  {
+    "check": "at_least_one_model_beats_baseline_pr_auc_plus_0_02",
+    "status": "PASS",
+    "detail": "Max ML PR-AUC: 0.2185 >= 0.1339 (Baseline: 0.1139)"
+  },
+  {
+    "check": "test_results_ci_has_bootstrap_confidence_intervals",
+    "status": "PASS",
+    "detail": "Exists: True, Rows: 4, Columns: ['model', 'pr_auc_mean', 'pr_auc_ci_lower', 'pr_auc_ci_upper', 'roc_auc_mean', 'roc_auc_ci_lower', 'roc_auc_ci_upper', 'recall_f2_mean', 'recall_f2_ci_lower', 'recall_f2_ci_upper', 't_f2', 'n_resamples']"
+  },
+  {
+    "check": "all_4_required_figures_exist_and_valid",
+    "status": "PASS",
+    "detail": "Figures: ['11_model_comparison_bar.png (83760 bytes)', '11_confusion_matrices.png (273420 bytes)', '11_roc_curves.png (211944 bytes)', '11_pr_curves.png (173737 bytes)']"
+  }
+]

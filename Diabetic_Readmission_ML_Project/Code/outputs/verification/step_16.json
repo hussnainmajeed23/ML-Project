@@ -1,0 +1,32 @@
+[
+  {
+    "check": "report_fact_sheet_exists_and_source_tagged",
+    "status": "PASS",
+    "detail": "C:\\Users\\PTCL\\Desktop\\ML Project\\Report\\report_fact_sheet.md"
+  },
+  {
+    "check": "fact_sheet_10_values_match_source_tables",
+    "status": "PASS",
+    "detail": "10 independently checked values from saved artifacts"
+  },
+  {
+    "check": "outline_has_nine_headings_and_word_targets",
+    "status": "PASS",
+    "detail": "Title, Abstract, Introduction, Related Work, Methodology, Evaluation, Results, Conclusion/Future Improvements, References"
+  },
+  {
+    "check": "references_verified_and_required_citations_present",
+    "status": "PASS",
+    "detail": "17 references; 4 from 2026"
+  },
+  {
+    "check": "no_report_drafted_paragraphs_over_three_sentences",
+    "status": "PASS",
+    "detail": "all non-outline Markdown paragraphs are at most three sentences"
+  },
+  {
+    "check": "report_search_log_figures_tables_and_ready_results_table_exist",
+    "status": "PASS",
+    "detail": "numbered figures/tables and Word/LaTeX-ready results table"
+  }
+]

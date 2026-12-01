@@ -1,0 +1,32 @@
+[
+  {
+    "check": "raw_data_shape_101766_50",
+    "status": "PASS",
+    "detail": "Loaded shape: (101766, 50)"
+  },
+  {
+    "check": "na_handling_integrity",
+    "status": "PASS",
+    "detail": "Raw '?' count: 0, A1Cresult 'None' count: 84748, A1Cresult NaNs: 0"
+  },
+  {
+    "check": "encounter_id_unique_and_no_row_duplicates",
+    "status": "PASS",
+    "detail": "Duplicate encounter_ids: 0, Full-row duplicates: 0"
+  },
+  {
+    "check": "all_9_required_tables_exist",
+    "status": "PASS",
+    "detail": "Found 9/9 tables (Missing: [])"
+  },
+  {
+    "check": "dtypes_table_covers_all_50_columns",
+    "status": "PASS",
+    "detail": "dtypes.csv has 50 rows"
+  },
+  {
+    "check": "notebook_sec2_has_3_interpretations",
+    "status": "PASS",
+    "detail": "Found 5 interpretation cells in Section 2"
+  }
+]

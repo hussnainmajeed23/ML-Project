@@ -1,0 +1,4 @@
+Partition,Encounters,Encounter_Share,Unique_Patients,Positive_Readmissions,Readmission_Rate
+Train (70%),69538,70.00%,48953,7919,11.39%
+Test (30%),29802,30.00%,21034,3395,11.39%
+Total Cohort,99340,100.00%,69987,11314,11.39%

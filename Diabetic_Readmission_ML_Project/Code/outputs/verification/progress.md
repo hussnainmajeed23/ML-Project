@@ -1,0 +1,84 @@
+# Project Build Verification Progress
+
+- 2026-11-12 16:26 | STEP 00 | PASS | Environment and scaffolding initialized
+- 2026-11-12 16:40 | STEP 01 | PASS | Dataset acquired, validated and provenance documented
+- 2026-11-12 16:45 | STEP 02 | PASS | Data loading, schema audit, dictionary, and statistics verified
+- 2026-11-12 16:48 | STEP 03 | PASS | Cleaned dataset verified: 99340 rows, prevalence: 11.39%
+- 2026-11-12 16:52 | STEP 04 | PASS | Group split verified: 69538 train, 29802 test, 0 patient overlap
+- 2026-11-12 16:58 | STEP 05 | PASS | EDA completed on df_train with 13 figures and zero test leakage
+- 2026-11-12 17:04 | STEP 06 | PASS | Pipeline verified: 125 features, zero leakage, robust to unseen categories
+- 2026-11-12 17:08 | STEP 07 | PASS | Baselines verified: Majority acc=0.8861, PR-AUC=0.1139
+- 2026-11-14 23:08 | STEP 08 | PASS | 7 models verified: Top PR-AUC (hgb)=0.2107
+- 2026-11-15 01:12 | STEP 09 | PASS | Top model: xgb (Tuned PR-AUC=0.2127)
+- 2026-11-15 01:15 | STEP 09 | PASS | Top model: xgb (Tuned PR-AUC=0.2127)
+- 2026-11-15 15:35 | STEP 10 | PASS | Thresholds optimized: xgb t_f2=0.431 (Recall=0.755)
+- 2026-11-15 15:36 | STEP 10 | PASS | Thresholds optimized: xgb t_f2=0.431 (Recall=0.755)
+- 2026-11-15 15:44 | STEP 11 | PASS | Test evaluation verified: Top model=rf (PR-AUC=0.2185, ROC-AUC=0.6717)
+- 2026-11-15 15:45 | STEP 11 | PASS | Test evaluation verified: Top model=rf (PR-AUC=0.2185, ROC-AUC=0.6717)
+- 2026-11-15 15:48 | STEP 12 | PASS | Error & Subgroup Analysis verified: XGB Recall=76.85% (NNE=6.42, 9 subgroups audited)
+- 2026-11-15 16:01 | STEP 13 | FAIL | Feature interpretation completed: permutation, native, odds ratios, and SHAP
+- 2026-11-15 16:02 | STEP 13 | PASS | Feature interpretation completed: permutation, native, odds ratios, and SHAP
+- 2026-11-15 16:02 | STEP 13 | PASS | Feature interpretation completed: permutation, native, odds ratios, and SHAP
+- 2026-11-15 16:04 | STEP 13 | PASS | Feature interpretation completed: permutation, native, odds ratios, and SHAP
+- 2026-11-15 16:19 | STEP 14 | PASS | Grouped-CV sensitivity experiments completed with SMOTE inside pipeline
+- 2026-11-15 16:20 | STEP 14 | PASS | Grouped-CV sensitivity experiments completed with SMOTE inside pipeline
+- 2026-11-15 16:25 | STEP 15 | PASS | Project questions, evidence-based limitations, and future work completed
+- 2026-11-15 16:36 | STEP 16 | FAIL | Report fact sheet, outline, verified references, figures, and tables completed
+- 2026-11-15 16:37 | STEP 16 | PASS | Report fact sheet, outline, verified references, figures, and tables completed
+- 2026-11-15 17:08 | STEP 17 | PASS | 15-slide presentation and demo script completed; visual check skipped (LibreOffice unavailable)
+- 2026-11-15 19:09 | STEP 02 | PASS | Data loading, schema audit, dictionary, and statistics verified
+- 2026-11-15 19:09 | STEP 03 | PASS | Cleaned dataset verified: 99340 rows, prevalence: 11.39%
+- 2026-11-15 19:10 | STEP 04 | PASS | Group split verified: 69538 train, 29802 test, 0 patient overlap
+- 2026-11-15 19:10 | STEP 05 | PASS | EDA completed on df_train with 13 figures and zero test leakage
+- 2026-11-15 19:11 | STEP 06 | PASS | Pipeline verified: 125 features, zero leakage, robust to unseen categories
+- 2026-11-15 19:12 | STEP 07 | PASS | Baselines verified: Majority acc=0.8861, PR-AUC=0.1139
+- 2026-11-15 19:12 | STEP 08 | PASS | 7 models verified: Top PR-AUC (hgb)=0.2107
+- 2026-11-15 19:13 | STEP 09 | PASS | Top model: xgb (Tuned PR-AUC=0.2127)
+- 2026-11-15 19:13 | STEP 10 | FAIL | Thresholds optimized: xgb t_f2=0.431 (Recall=0.755)
+- 2026-11-15 19:15 | STEP 02 | PASS | Data loading, schema audit, dictionary, and statistics verified
+- 2026-11-15 19:15 | STEP 03 | PASS | Cleaned dataset verified: 99340 rows, prevalence: 11.39%
+- 2026-11-15 19:15 | STEP 04 | PASS | Group split verified: 69538 train, 29802 test, 0 patient overlap
+- 2026-11-15 19:15 | STEP 05 | PASS | EDA completed on df_train with 13 figures and zero test leakage
+- 2026-11-15 19:15 | STEP 06 | PASS | Pipeline verified: 125 features, zero leakage, robust to unseen categories
+- 2026-11-15 19:15 | STEP 07 | PASS | Baselines verified: Majority acc=0.8861, PR-AUC=0.1139
+- 2026-11-15 19:15 | STEP 08 | PASS | 7 models verified: Top PR-AUC (hgb)=0.2107
+- 2026-11-15 19:15 | STEP 09 | PASS | Top model: xgb (Tuned PR-AUC=0.2127)
+- 2026-11-15 19:15 | STEP 10 | PASS | Thresholds optimized: xgb t_f2=0.431 (Recall=0.755)
+- 2026-11-15 19:17 | STEP 11 | PASS | Test evaluation verified: Top model=rf (PR-AUC=0.2185, ROC-AUC=0.6717)
+- 2026-11-15 19:17 | STEP 12 | PASS | Error & Subgroup Analysis verified: XGB Recall=76.85% (NNE=6.42, 9 subgroups audited)
+- 2026-11-15 19:17 | STEP 13 | PASS | Feature interpretation completed: permutation, native, odds ratios, and SHAP
+- 2026-11-15 19:17 | STEP 14 | PASS | Grouped-CV sensitivity experiments completed with SMOTE inside pipeline
+- 2026-11-15 19:17 | STEP 15 | PASS | Project questions, evidence-based limitations, and future work completed
+- 2026-11-15 19:19 | STEP 18 | PASS | Final reproducibility, leakage, traceability, and ZIP audit
+- 2026-11-15 19:20 | STEP 18 | PASS | Final reproducibility, leakage, traceability, and ZIP audit
+- 2026-11-15 19:21 | STEP 18 | PASS | Final reproducibility, leakage, traceability, and ZIP audit
+- 2026-11-15 23:50 | STEP 17 | PASS | 15-slide presentation and demo script completed; representative visual review passed
+- 2026-11-15 23:59 | STEP 18 | PASS | Final reproducibility, leakage, traceability, and ZIP audit
+- 2026-11-16 00:18 | STEP 02 | PASS | Data loading, schema audit, dictionary, and statistics verified
+- 2026-11-16 00:18 | STEP 03 | PASS | Cleaned dataset verified: 99340 rows, prevalence: 11.39%
+- 2026-11-16 00:18 | STEP 04 | PASS | Group split verified: 69538 train, 29802 test, 0 patient overlap
+- 2026-11-16 00:18 | STEP 05 | PASS | EDA completed on df_train with 13 figures and zero test leakage
+- 2026-11-16 00:18 | STEP 06 | PASS | Pipeline verified: 125 features, zero leakage, robust to unseen categories
+- 2026-11-16 00:18 | STEP 07 | PASS | Baselines verified: Majority acc=0.8861, PR-AUC=0.1139
+- 2026-11-16 00:19 | STEP 08 | PASS | 7 models verified: Top PR-AUC (hgb)=0.2107
+- 2026-11-16 00:19 | STEP 09 | PASS | Top model: xgb (Tuned PR-AUC=0.2127)
+- 2026-11-16 00:19 | STEP 10 | PASS | Thresholds optimized: xgb t_f2=0.431 (Recall=0.755)
+- 2026-11-16 00:20 | STEP 11 | PASS | Test evaluation verified: Top model=rf (PR-AUC=0.2185, ROC-AUC=0.6717)
+- 2026-11-16 00:20 | STEP 12 | PASS | Error & Subgroup Analysis verified: XGB Recall=76.85% (NNE=6.42, 9 subgroups audited)
+- 2026-11-16 00:20 | STEP 13 | PASS | Feature interpretation completed: permutation, native, odds ratios, and SHAP
+- 2026-11-16 00:20 | STEP 14 | PASS | Grouped-CV sensitivity experiments completed with SMOTE inside pipeline
+- 2026-11-16 00:20 | STEP 15 | PASS | Project questions, evidence-based limitations, and future work completed
+- 2026-11-16 00:30 | STEP 02 | PASS | Data loading, schema audit, dictionary, and statistics verified
+- 2026-11-16 00:30 | STEP 03 | PASS | Cleaned dataset verified: 99340 rows, prevalence: 11.39%
+- 2026-11-16 00:30 | STEP 04 | PASS | Group split verified: 69538 train, 29802 test, 0 patient overlap
+- 2026-11-16 00:30 | STEP 05 | PASS | EDA completed on df_train with 13 figures and zero test leakage
+- 2026-11-16 00:30 | STEP 06 | PASS | Pipeline verified: 125 features, zero leakage, robust to unseen categories
+- 2026-11-16 00:30 | STEP 07 | PASS | Baselines verified: Majority acc=0.8861, PR-AUC=0.1139
+- 2026-11-16 00:31 | STEP 08 | PASS | 7 models verified: Top PR-AUC (hgb)=0.2107
+- 2026-11-16 00:31 | STEP 09 | PASS | Top model: xgb (Tuned PR-AUC=0.2127)
+- 2026-11-16 00:31 | STEP 10 | PASS | Thresholds optimized: xgb t_f2=0.431 (Recall=0.755)
+- 2026-11-16 00:33 | STEP 11 | PASS | Test evaluation verified: Top model=rf (PR-AUC=0.2185, ROC-AUC=0.6717)
+- 2026-11-16 00:33 | STEP 12 | PASS | Error & Subgroup Analysis verified: XGB Recall=76.85% (NNE=6.42, 9 subgroups audited)
+- 2026-11-16 00:33 | STEP 13 | PASS | Feature interpretation completed: permutation, native, odds ratios, and SHAP
+- 2026-11-16 00:33 | STEP 14 | PASS | Grouped-CV sensitivity experiments completed with SMOTE inside pipeline
+- 2026-11-16 00:33 | STEP 15 | PASS | Project questions, evidence-based limitations, and future work completed
